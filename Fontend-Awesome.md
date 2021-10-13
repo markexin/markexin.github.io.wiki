@@ -12,6 +12,7 @@
 
 ### 框架
 - [拖拽平台lowcode](https://github.com/H5-Dooring/dooringx)
+- [短视频加工库](https://github.com/tnfe/FFCreator/blob/master/README.zh-CN.md)
 
 ### 开源系统
 - [支付系统](https://gitee.com/jeequan/jeepay)
