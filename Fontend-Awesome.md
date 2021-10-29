@@ -8,6 +8,7 @@
 - [UI KIT](https://getuikit.com/docs/modal)
 - [react pc UI库 ](https://github.com/rsuite/rsuite)
 - [UI PC KIT](https://github.com/DouyinFE/semi-design)
+- [抖音PC UI KIT](https://semi.design/zh-CN/)
 
 ### CSS 
 
