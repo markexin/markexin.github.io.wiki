@@ -28,6 +28,7 @@
 - [前端UI系统框架](https://github.com/lgf196/ant-simple-pro)
 - [性能监控回放](https://github.com/openreplay/openreplay)
 - [node-cms 内容管理系统](https://github.com/welkinwong/nodercms)
+- [快速构建kubernetes集群](https://github.com/ameizi/vagrant-kubernetes-cluster)
 
 ### 单元测试
 - [karma](https://github.com/karma-runner/karma)
