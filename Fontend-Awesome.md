@@ -29,6 +29,7 @@
 - [性能监控回放](https://github.com/openreplay/openreplay)
 - [node-cms 内容管理系统](https://github.com/welkinwong/nodercms)
 - [快速构建kubernetes集群](https://github.com/ameizi/vagrant-kubernetes-cluster)
+- [持续集成测试系统](https://github.com/metersphere/metersphere)
 
 ### 单元测试
 - [karma](https://github.com/karma-runner/karma)
